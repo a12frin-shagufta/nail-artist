@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Libre+Baskerville:wght@400;700&display=swap');
+@import "tailwindcss";
+
+
+h1, h2, h3, .font-serif {
+  
+  font-family: 'Libre Baskerville', serif;
+  
+}
+body {
+ /* Canva ka white */
+  font-family: 'Inter', sans-serif;
+  color: #5A4634; /* Canva wale brown text tone ke close */
+   margin: 0; background: #fffaf3;
+}
+
+/* index.css */
+html #root { scroll-behavior: smooth;
+height: 100%; 
+}
+
+
+/* Smooth moving gradient */
