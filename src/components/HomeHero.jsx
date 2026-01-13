@@ -8,7 +8,7 @@ import { FiMapPin, FiPlay, FiPause, FiCamera } from "react-icons/fi";
 export default function HomeHero() {
   const stories = [
     { id: 1, video: "/video/nail1.mp4", duration: 8000, preview: "https://i.pinimg.com/736x/3e/fc/b9/3efcb913c3839cb997c628ae66644d51.jpg", title: "Runway — Dubai" },
-    { id: 2, video: "/video/nail.mp4", duration: 7000, preview: "https://i.pinimg.com/736x/33/be/eb/33beeb5d76b78e3357bf767686f62e91.jpg", title: "Editorial — Muscat" },
+    // { id: 2, video: "/video/nail.mp4", duration: 7000, preview: "https://i.pinimg.com/736x/33/be/eb/33beeb5d76b78e3357bf767686f62e91.jpg", title: "Editorial — Muscat" },
   ];
 
   const [idx, setIdx] = useState(0);
